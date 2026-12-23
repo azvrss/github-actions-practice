@@ -4,9 +4,9 @@
 **Группа:** ИБ-23-1  
 **Проект:** консольный калькулятор с автотестами
 
-## Запуск
+## Запуск калькулятора
 
-Требуется Python 3.10 или новее:
+Требуется Python 3.10 или новее.
 
 ```bash
 python calculator.py 8 4 add
@@ -15,14 +15,10 @@ python calculator.py 8 4 multiply
 python calculator.py 8 4 divide
 ```
 
-## Локальный запуск тестов
+## Запуск тестов
 
-```bash
 python -m unittest discover -s tests -v
-```
 
-GitHub Actions запускает этот тестовый набор для Pull Request в `main` и при push в `main`.
+## Автоматизация
 
-## Отправка задания
-
-Создайте на GitHub пустой репозиторий, затем в этой папке выполните `git init -b main`. Сделайте отдельную ветку `feature/automation`, три содержательных коммита, отправьте обе ветки на GitHub, откройте Pull Request в `main`, дождитесь зелёного результата Actions и выполните Merge.
+GitHub Actions запускает автотесты при создании или обновлении Pull Request в main, а также при отправке изменений в main.
